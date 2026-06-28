@@ -1,0 +1,17 @@
+{
+  "products": [
+    {"name": "Python测试驱动开发", "price": 79.00, "expected_status": 201},
+    {"name": "软件测试的艺术", "price": 59.90, "expected_status": 201},
+    {"name": "", "price": 10.00, "expected_status": 400},
+    {"name": null, "price": 10.00, "expected_status": 400}
+  ],
+  "cart_items": [
+    {"product_id": 1, "quantity": 1, "desc": "正常数量1"},
+    {"product_id": 1, "quantity": 5, "desc": "数量5"},
+    {"product_id": 1, "quantity": 0, "desc": "数量0(边界)"}
+  ],
+  "auth_users": [
+    {"username": "edge_user1", "email": "edge1@test.com", "password": "Pass123!", "desc": "正常用户"},
+    {"username": "", "email": "empty@test.com", "password": "Pass123", "desc": "空用户名"}
+  ]
+}
